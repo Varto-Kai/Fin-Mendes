@@ -1,0 +1,14 @@
+# Build
+bin/
+obj/
+
+# credenciais
+
+Certificates/*.pfx
+ngrok.yml
+*.user
+
+# IDE
+
+.vs/
+.vscode/
